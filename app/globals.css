@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .gradient-bg {
+    @apply bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500;
+  }
+  
+  .glass-card {
+    @apply bg-white/95 backdrop-blur-sm border border-white/20 shadow-xl;
+  }
+  
+  .node-wallet {
+    fill: #6366f1;
+    stroke: #4338ca;
+    stroke-width: 3px;
+  }
+  
+  .node-token {
+    fill: #3b82f6;
+    stroke: #1d4ed8;
+    stroke-width: 2px;
+  }
+  
+  .node-text {
+    fill: white;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    text-anchor: middle;
+    dominant-baseline: central;
+    pointer-events: none;
+  }
+  
+  .link {
+    stroke: #9ca3af;
+    stroke-opacity: 0.8;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400;
+}
